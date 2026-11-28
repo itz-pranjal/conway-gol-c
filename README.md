@@ -1,10 +1,10 @@
 # Conway's Game of Life 
 
-A simple implimentation of **Conway's game of life** build in C using [raylib].
+A simple implementation of **Conway's game of life** built in C using [raylib].
 
-"conway's game of life" or simple Life,is a cellural automaton devised by the british mathematician John Horton Conway in 1970.Despite having a few simple rules,it can produce fascinating patterns.
+"conway's game of life" or simple Life,is a cellular automaton devised by the British mathematician John Horton Conway in 1970. Despite having a few simple rules,it can produce fascinating patterns.
 
-## ScreenShort  
+## ScreenShot  
 
 <p align="center">
 <img src="./screen.png"width="500">
@@ -16,7 +16,7 @@ A simple implimentation of **Conway's game of life** build in C using [raylib].
 - Simple keyboard controls.
 - Restart functionality.
 
-## How Does It Works?
+## How Does It Work?
 
 The Game of Life consists of a grid of cells, where each cell can be in one of two states:
 
@@ -27,12 +27,12 @@ Each cell interacts with its eight neighboring cells (horizontally, vertically, 
 
 The status of every cell changes simultaneously with each generation according to four basic rules:
 
-|Cell State |Live neighbors |Nest State                  |
+|Cell State |Live neighbors |Next State                  |
 |-----------|---------------|----------------------------|
 |   Alive   |       0-1     |   Dies(Underpopulation)    |
 |   Alive   |       2-3     |   Survives                 |
 |   Alive   |       4-8     |   Dies(Overpopulation)     |
-|   Dead    |    Ecactly 3  |   Become Alive(reproduce)  |
+|   Dead    |    Exactly 3  |   Become Alive(reproduce)  |
 
 These simple rules create complex and sometimes unpredictable patterns.
 
@@ -77,11 +77,11 @@ chmod +x forgetmenot-linux-amd64
 |     Key    |           Action       |
 |------------|------------------------|
 | **Space**  |  To change mode.       |
-|**R**       | Restart the simulation.|
+|  **R**     | Restart the simulation.|
 
 ## limitations 
 
-- **fixed grid size**: The simulation used a predefined grid siz
+- **fixed grid size**: The simulation used a predefined grid size
 - **No Save/load**: simulation states cannot currently be saved or restored.
 
 
