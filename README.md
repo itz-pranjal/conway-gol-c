@@ -1,6 +1,6 @@
 # Conway's Game of Life 
 
-A simple implimentation of **Conway's game of life** build in C using [raylib].
+A simple implementation of **Conway's game of life** build in C using [raylib].
 
 "conway's game of life" or simple Life,is a cellural automaton devised by the british mathematician John Horton Conway in 1970.Despite having a few simple rules,it can produce fascinating patterns.
 
@@ -27,7 +27,7 @@ Each cell interacts with its eight neighboring cells (horizontally, vertically, 
 
 The status of every cell changes simultaneously with each generation according to four basic rules:
 
-|Cell State |Live neighbors |Nest State                  |
+|Cell State |Live neighbors |Next State                  |
 |-----------|---------------|----------------------------|
 |   Alive   |       0-1     |   Dies(Underpopulation)    |
 |   Alive   |       2-3     |   Survives                 |
